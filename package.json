@@ -1,0 +1,22 @@
+{
+  "name": "keyinit",
+  "version": "0.0.2",
+  "main": "index.js",
+  "type": "module",
+  "types": "index.d.ts",
+  "keywords": [
+    "otp generator",
+    "random number"
+  ],
+  "author": "Mahmud Rahman",
+  "license": "MIT",
+  "description": "Generate Random number!",
+  "homepage": "https://github.com/mahmud-js/keyinit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahmud-js/keyinit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mahmud-js/keyinit/issues"
+  }
+}
